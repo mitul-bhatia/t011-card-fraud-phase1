@@ -1,3 +1,5 @@
+![Card Fraud Triage](docs/banner.svg)
+
 <div align="center">
 
 # Card Fraud Triage
